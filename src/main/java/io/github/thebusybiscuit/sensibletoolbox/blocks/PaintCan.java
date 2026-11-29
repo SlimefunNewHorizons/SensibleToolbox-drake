@@ -60,8 +60,9 @@ public class PaintCan extends BaseSTBBlock implements LevelReporter {
 
     public PaintCan(ConfigurationSection conf) {
         super(conf);
+        // Color first: setPaintLevel() may repaint the level monitor, which reads the color.
+        color = DyeColor.valueOf(conf.getString("paintColor", DyeColor.WHITE.name()));
         setPaintLevel(conf.getInt("paintLevel"));
-        setColor(DyeColor.valueOf(conf.getString("paintColor")));
     }
 
     public static int getMaxPaintLevel() {
