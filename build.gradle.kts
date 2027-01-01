@@ -51,7 +51,7 @@ dependencies {
     testImplementation("org.mockito:mockito-core:5.25.0")
     testImplementation("org.slf4j:slf4j-simple:2.0.20")
     testImplementation("org.ow2.asm:asm:9.11.1")
-    testImplementation("org.xerial:sqlite-jdbc:3.54.1.0")
+    testImplementation("org.xerial:sqlite-jdbc:3.55.0.0")
     testImplementation("org.mockbukkit.mockbukkit:mockbukkit-v1.21:4.116.3") {
         exclude(group = "org.jetbrains", module = "annotations")
     }
